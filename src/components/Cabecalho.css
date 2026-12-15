@@ -1,0 +1,15 @@
+.cabecalho {
+  background-color: #0369a1 !important;
+  color: #ffffff;
+  height: 68px;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  border-bottom: 4px solid #f97316;
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
